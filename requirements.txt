@@ -1,0 +1,4 @@
+robin_stocks
+requests
+python-dotenv
+mcp
